@@ -1,0 +1,14 @@
+{
+  "appId": "com.brewstudio.app",
+  "appName": "Brew Studio",
+  "webDir": "www",
+  "server": {
+    "iosScheme": "capacitor",
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
